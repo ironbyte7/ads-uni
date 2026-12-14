@@ -1,7 +1,9 @@
 import java.util.Scanner;
 
 public class First{
+    static int calls = 0;
     static int count(int n, int b, int sum){
+        calls+=1;
         if (n==0){
             return sum;
         }
