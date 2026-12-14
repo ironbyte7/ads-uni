@@ -1,7 +1,9 @@
 import java.util.Scanner;
 
 public class Second{
+    static int calls = 0;
     static int find(int arr[], int s, int max){
+        calls+=1;
         if (s==0){
             if(arr[0]>max){
                 return arr[0];
