@@ -1,7 +1,9 @@
 import java.util.Scanner;
 
 public class Third{
+    static int calls = 0;
     static int find(int a, int n, int m){
+        calls+=1;
         if(n==0){
             return 1%m;
         }
