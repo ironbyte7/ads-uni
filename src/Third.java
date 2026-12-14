@@ -2,7 +2,7 @@ import java.util.Scanner;
 
 public class Third{
     static int calls = 0;
-    static int find(int a, int n, int m){
+    static int find(long a, int n, long m){
         calls+=1;
         if(n==0){
             return 1%m;
@@ -28,13 +28,13 @@ public class Third{
         Scanner sc = new Scanner(System.in);
 
         System.out.println("Write a: ");
-        int a = sc.nextInt();
+        int a = sc.nextLong();
 
         System.out.println("Write n: ");
         int n = sc.nextInt();
 
         System.out.println("Write m: ");
-        int m = sc.nextInt();
+        int m = sc.nextLong();
 
         System.out.println(find(a, n, m));
         System.out.println(find1(a, n, m));
